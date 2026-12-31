@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,y=1 for 0111,y=1,PASS,log row T8
+T02,Missing or empty input,y=x for 011x,y=x,PASS,log MISSING line
+T03,Constraint violation,"y=0, mismatch=1","y=0, mismatch=1",PASS,log BAD ROW line
