@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,"Icarus Verilog log (Section 7), vector r,e,a,b=0111"
+T02,Missing input (input_a = x),x,x,PASS,"Icarus Verilog log (Section 7), vector r,e,a,b=01x1"
+T03,Constraint violation (reset=1 and enable=1),0,0,PASS,"Icarus Verilog log (Section 7), vector r,e,a,b=1111"
