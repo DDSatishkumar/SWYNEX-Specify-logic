@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,sim log line T01
+T02,Missing input (input_b = z),x,x,PASS,sim log line T02
+T03,Enable asserted during reset,0,0,PASS,sim log line T03
